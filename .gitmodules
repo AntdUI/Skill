@@ -1,0 +1,4 @@
+[submodule "AntdUI"]
+	path = AntdUI
+	url = https://github.com/AntdUI/AntdUI.git
+	branch = main
